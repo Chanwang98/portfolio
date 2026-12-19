@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>王耀琛</title>
+  <meta name="portfolio-version" content="2.0.0" />
+  <title>王耀琛 · 结构研发工程师</title>
   <meta name="description" content="王耀琛（Chan）· 结构研发工程师的个人主页：教育背景、工作经历、项目经历与作品集。" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%234f46e5'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial, sans-serif' font-weight='700' fill='white' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="assets/css/style.css" />
-</head>
+<link rel="stylesheet" href="assets/portfolio-v2.0.0/style.css"></head>
 <body id="top">
 
   <!-- ===================== 顶部导航 ===================== -->
@@ -18,10 +18,12 @@
       </a>
       <ul class="nav-links">
         <li><a href="#about"><span data-zh="关于" data-en="About"></span></a></li>
-        <li><a href="#education"><span data-zh="教育背景" data-en="Education"></span></a></li>
-        <li><a href="#experience"><span data-zh="工作经历" data-en="Experience"></span></a></li>
+        <li><a href="#expertise"><span data-zh="能力" data-en="Expertise"></span></a></li>
+<li><a href="#experience"><span data-zh="工作经历" data-en="Experience"></span></a></li>
         <li><a href="#projects"><span data-zh="项目经历" data-en="Projects"></span></a></li>
         <li><a href="#portfolio"><span data-zh="作品" data-en="Portfolio"></span></a></li>
+        <li><a href="#patents"><span data-zh="专利" data-en="Patents"></span></a></li>
+<li><a href="#education"><span data-zh="教育背景" data-en="Education"></span></a></li>
         <li><a href="#contact"><span data-zh="联系" data-en="Contact"></span></a></li>
       </ul>
       <button class="lang-toggle" id="langToggle" type="button" aria-label="切换语言 / Toggle language">
@@ -35,12 +37,12 @@
     <!-- ===================== Hero ===================== -->
     <section class="hero">
       <div class="container hero-inner">
-        <p class="hero-eyebrow reveal" data-zh="你好，我是" data-en="Hi, I'm"></p>
+
 
         <div class="hero-head reveal">
           <div class="hero-head-text">
-            <h1 class="hero-name"><span data-zh="王耀琛" data-en="Chan">王耀琛</span><span class="dot">.</span></h1>
-            <p class="hero-role"><span data-zh="结构研发工程师" data-en="Structural R&amp;D Engineer"></span></p>
+            <h1 class="hero-name"><span data-zh="王耀琛" data-en="Chan Wang">王耀琛</span><span class="dot">.</span></h1>
+            <p class="hero-role"><span data-zh="结构研发工程师" data-en="Mechanical R&amp;D Engineer"></span></p>
           </div>
           <div class="hero-avatar">
             <img src="assets/images/avatar.jpg" alt="个人照片 / Profile photo"
@@ -48,51 +50,226 @@
           </div>
         </div>
 
-        <p class="hero-tagline reveal"
-           data-zh="专注车载光学产品结构设计，善于在可靠性、工艺与成本之间找到平衡。"
-           data-en="Focused on structural design of automotive optical products, skilled at balancing reliability, manufacturability and cost."></p>
-
+<p class="hero-tagline reveal" data-zh="为车载投影光机与智能大灯设计机械结构，从光路切换样机到量产开发，跟进设计、验证与交付。" data-en="Mechanical design for automotive projectors and smart headlamps, from optical switching prototypes to validation and production development.">为车载投影光机与智能大灯设计机械结构，从光路切换样机到量产开发，跟进设计、验证与交付。</p>
         <div class="hero-cta reveal">
-          <a class="btn btn-primary" href="#portfolio"><span data-zh="查看作品" data-en="View Portfolio"></span></a>
-          <a class="btn btn-ghost" href="#contact"><span data-zh="联系我" data-en="Contact Me"></span></a>
+          <a class="btn btn-primary" href="#projects"><span data-zh="查看项目" data-en="View Projects"></span></a>
+          <a class="btn btn-ghost" href="#contact"><span data-zh="联系" data-en="Contact"></span></a>
         </div>
 
         <div class="hero-stats reveal">
-          <div class="stat">
-            <span class="stat-num">2+</span>
-            <span class="stat-label" data-zh="年经验" data-en="Years Exp."></span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">9+</span>
-            <span class="stat-label" data-zh="完成项目" data-en="Projects"></span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">2</span>
-            <span class="stat-label" data-zh="量产产品" data-en="Products Shipped"></span>
-          </div>
-          <div class="stat">
-            <span class="stat-num">2</span>
-            <span class="stat-label" data-zh="专利" data-en="Patents"></span>
-          </div>
+<div class="stat"><span class="stat-num">2+</span><span class="stat-label" data-zh="年研发经验" data-en="Years in R&amp;D">年研发经验</span>
+</div>
+<div class="stat"><span class="stat-num">9</span><span class="stat-label" data-zh="款产品开发经历" data-en="Product designs">款产品开发经历</span>
+</div>
+<div class="stat"><span class="stat-num">3</span><span class="stat-label" data-zh="个 DMD 平台" data-en="DMD platforms">个 DMD 平台</span>
+</div>
+<div class="stat"><span class="stat-num">6</span><span class="stat-label" data-zh="个协作专业" data-en="Disciplines coordinated">个协作专业</span>
+</div>        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 个人简介 ===================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow" data-zh="个人简介" data-en="Profile"></span>
+<h2 class="" data-zh="从光机整机到精密镜头" data-en="From optical engines to precision lenses">从光机整机到精密镜头</h2>
+</header>
+<p class="about-text reveal" data-zh="独立完成了三个 DMD 平台的光机机械结构设计，也提出过让同一台样机切换白光与彩光的机构方案。目前负责车载投影镜头的机械结构，兼任整灯技术项目经理（TPM），协调六个专业的研发任务。" data-en="Designed the mechanical assemblies for optical engines across three DMD platforms and proposed a mechanism for switching between white and colored light. Current responsibilities include projection lens design and coordination across six disciplines as technical program manager (TPM) for a headlamp system.">独立完成了三个 DMD 平台的光机机械结构设计，也提出过让同一台样机切换白光与彩光的机构方案。目前负责车载投影镜头的机械结构，兼任整灯技术项目经理（TPM），协调六个专业的研发任务。</p>
+</div>
+</section>
+<section id="expertise" class="section">
+<div class="container">
+<header class="section-head reveal"><span class="eyebrow" data-zh="核心能力" data-en="Expertise">核心能力</span>
+<h2 class="" data-zh="工程实践" data-en="Engineering practice">工程实践</h2>
+</header>
+<div class="project-grid">
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">01</span><span class="project-tag" data-zh="设计" data-en="Design">设计</span>
+</div>
+<h3 class="" data-zh="光机与精密结构" data-en="Optomechanical design">光机与精密结构</h3>
+<p class="" data-zh="使用 CATIA 完成整机布局、镜片定位、公差分析与工程图设计。" data-en="CATIA for system layout, lens mounting, tolerance analysis and engineering drawings.">使用 CATIA 完成整机布局、镜片定位、公差分析与工程图设计。</p>
+</article>
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">02</span><span class="project-tag" data-zh="制造" data-en="Manufacturing">制造</span>
+</div>
+<h3 class="" data-zh="设计如何落地" data-en="Design for manufacture">设计如何落地</h3>
+<p class="" data-zh="与供应商评审注塑、机加工和装配方案，在设计阶段排查制造风险。" data-en="Review of molding, machining and assembly with suppliers to catch manufacturing risks early.">与供应商评审注塑、机加工和装配方案，在设计阶段排查制造风险。</p>
+</article>
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">03</span><span class="project-tag" data-zh="验证" data-en="Validation">验证</span>
+</div>
+<h3 class="" data-zh="试验与仿真对照" data-en="Testing and simulation">试验与仿真对照</h3>
+<p class="" data-zh="用样件实测结果校核热仿真，再评估不同工况下的材料表现。" data-en="Thermal models validated against measurements before predicting material performance under new conditions.">用样件实测结果校核热仿真，再评估不同工况下的材料表现。</p>
+</article>
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">04</span><span class="project-tag" data-zh="协作" data-en="Coordination">协作</span>
+</div>
+<h3 class="" data-zh="整灯研发管理" data-en="Headlamp development">整灯研发管理</h3>
+<p class="" data-zh="协调跨专业任务，跟进样件装配、问题整改与模具开发。" data-en="Cross-functional coordination through prototype builds, corrective actions and tooling development.">协调跨专业任务，跟进样件装配、问题整改与模具开发。</p>
+</article>
+</div>
+</div>
+</section>    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow" data-zh="工作经历" data-en="Experience"></span>
+          <h2 data-zh="职业经历" data-en="Career"></h2>
+        </header>
+
+        <div class="timeline">
+          <article class="tl-item reveal">
+            <span class="tl-dot"></span>
+<span class="tl-meta" data-zh="2024.07 – 至今" data-en="Jul 2024 – Present">2024.07 – 至今</span>
+<h3 class="" data-zh="歌尔股份有限公司" data-en="Goertek Inc.">歌尔股份有限公司</h3>
+<p class="tl-sub" data-zh="结构研发工程师" data-en="Mechanical R&amp;D Engineer">结构研发工程师</p>            <ul class="tl-list">
+<li class="" data-zh="参与 3 款 DLP 光机、1 款 TFT 光机及 5 款智能大灯的结构开发。" data-en="Worked on mechanical development for three DLP optical engines, one TFT optical engine and five smart headlamps.">参与 3 款 DLP 光机、1 款 TFT 光机及 5 款智能大灯的结构开发。</li>
+<li class="" data-zh="主导 30 余次制造可行性评审，完成 10 余次公差分析，跟进装配及生产现场问题。" data-en="Led over 30 design-for-manufacture reviews, performed over 10 tolerance analyses and followed up on assembly and production issues.">主导 30 余次制造可行性评审，完成 10 余次公差分析，跟进装配及生产现场问题。</li>
+<li class="" data-zh="从报价阶段参与投影大灯量产开发，负责镜头结构并兼任整灯 TPM。" data-en="Joined a projection headlamp program at the quotation stage and took responsibility for lens mechanics and technical program management.">从报价阶段参与投影大灯量产开发，负责镜头结构并兼任整灯 TPM。</li>            </ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ===================== 关于我 ===================== -->
-    <section class="section" id="about">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="eyebrow" data-zh="关于我" data-en="About Me"></span>
-          <h2 data-zh="用结构设计，把想法变成可靠的产品" data-en="Turning ideas into reliable products through structural design."></h2>
-        </header>
-        <p class="about-text reveal"
-           data-zh="主导7款DLP/TFT光机及智能大灯产品结构设计，具备客户技术对接与项目管理复合能力。擅用AI工具提效（获公司AI创新奖），独立撰写专利2篇，善于推动跨部门协作落地。"
-           data-en="Led structural design for 7 DLP/TFT optical engines and smart headlamp products, combining customer technical liaison with project management. Skilled at using AI tools to boost efficiency (awarded the company's AI Innovation Award), independently wrote 2 patents, and good at driving cross-functional collaboration to delivery."></p>
-      </div>
-    </section>
-
-    <!-- ===================== 教育背景 ===================== -->
-    <section class="section section-alt" id="education">
+<section id="projects" class="section">
+<div class="container">
+<header class="section-head reveal"><span class="eyebrow" data-zh="项目经历" data-en="Projects">项目经历</span>
+<h2 class="" data-zh="精选工程项目" data-en="Selected engineering projects">精选工程项目</h2>
+</header>
+<div class="project-grid">
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">01</span><span class="project-tag" data-zh="精密结构" data-en="Lens mechanics">精密结构</span>
+</div>
+<h3 class="" data-zh="六片式投影镜头设计" data-en="Six-element projection lens">六片式投影镜头设计</h3>
+<p class="" data-zh="镜筒空间有限，增强内壁消光效果又会影响脱模和壁厚。与模具工程师一起调整结构边界和表面处理方案。" data-en="A stronger matte texture would affect mold release and barrel thickness. A joint review with tooling engineers helped balance surface finish and available space.">镜筒空间有限，增强内壁消光效果又会影响脱模和壁厚。与模具工程师一起调整结构边界和表面处理方案。</p>
+<ul class="project-list">
+<li class="" data-zh="独立设计镜片定位、承靠与固定结构" data-en="Designed lens positioning, seating and retention">独立设计镜片定位、承靠与固定结构</li>
+<li class="" data-zh="样件复测中未再观察到原有杂散光问题" data-en="The previously observed stray light was absent in the prototype retest">样件复测中未再观察到原有杂散光问题</li></ul>
+</article>
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">02</span><span class="project-tag" data-zh="机构创新" data-en="Mechanism design">机构创新</span>
+</div>
+<h3 class="" data-zh="双光路切换样机" data-en="Dual-path lighting prototype">双光路切换样机</h3>
+<p class="" data-zh="为让一台样机兼顾白光照明与彩色投影，提出光路切换机构方案，并负责机械结构设计。" data-en="Proposed a switching mechanism and designed its mechanical structure so one prototype could support white illumination and color projection.">为让一台样机兼顾白光照明与彩色投影，提出光路切换机构方案，并负责机械结构设计。</p>
+<ul class="project-list">
+<li class="" data-zh="团队完成实物样机并演示两种模式切换" data-en="The team demonstrated both modes on a working prototype">团队完成实物样机并演示两种模式切换</li></ul>
+</article>
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">03</span><span class="project-tag" data-zh="项目管理" data-en="Program management">项目管理</span>
+</div>
+<h3 class="" data-zh="投影大灯量产开发" data-en="Projection headlamp development">投影大灯量产开发</h3>
+<p class="" data-zh="样件装配时出现配合问题。协调相关专业评估处理方式，重新安排后续工作，减少对下一阶段的影响。" data-en="When a fit issue surfaced during assembly, a coordinated review of corrective options and a revised schedule helped protect the next milestone.">样件装配时出现配合问题。协调相关专业评估处理方式，重新安排后续工作，减少对下一阶段的影响。</p>
+<ul class="project-list">
+<li class="" data-zh="团队完成样件组装与性能测试" data-en="The team completed prototype assembly and performance testing">团队完成样件组装与性能测试</li>
+<li class="" data-zh="推动后续结构件启动开模，量产开发仍在进行" data-en="Helped start tooling for further parts. Development is ongoing">推动后续结构件启动开模，量产开发仍在进行</li></ul>
+</article>
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">04</span><span class="project-tag" data-zh="工程验证" data-en="Validation">工程验证</span>
+</div>
+<h3 class="" data-zh="反射镜热稳定性评估" data-en="Mirror thermal stability">反射镜热稳定性评估</h3>
+<p class="" data-zh="组织对比反射镜受热前后的面形，并用实测温度校核仿真，再评估高温表现。" data-en="Coordinated mirror surface measurements before and after heating and compared measured temperatures with simulations before assessing hotter conditions.">组织对比反射镜受热前后的面形，并用实测温度校核仿真，再评估高温表现。</p>
+<ul class="project-list">
+<li class="" data-zh="明确样件阶段的选材方案，保留备选方案" data-en="Established a provisional material choice and a fallback">明确样件阶段的选材方案，保留备选方案</li>
+<li class="" data-zh="最终选材仍需可靠性验证" data-en="Final selection remains subject to reliability testing">最终选材仍需可靠性验证</li></ul>
+</article>
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">05</span><span class="project-tag" data-zh="样机交付" data-en="Prototyping">样机交付</span>
+</div>
+<h3 class="" data-zh="智能大灯展会样机" data-en="Headlamp exhibition prototype">智能大灯展会样机</h3>
+<p class="" data-zh="兼任结构设计与项目管理，推动采用标准件，并将适合快速成型的非关键零件改为 3D 打印。" data-en="Combined mechanical design and project management duties. Introduced standard parts and used 3D printing for selected noncritical components.">兼任结构设计与项目管理，推动采用标准件，并将适合快速成型的非关键零件改为 3D 打印。</p>
+<ul class="project-list">
+<li class="" data-zh="样机开发周期缩短一半，按期展出" data-en="Halved prototype lead time and met the exhibition deadline">样机开发周期缩短一半，按期展出</li></ul>
+</article>
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">06</span><span class="project-tag" data-zh="包装设计" data-en="Packaging">包装设计</span>
+</div>
+<h3 class="" data-zh="量产光机包装改善" data-en="Protective packaging for optical engines">量产光机包装改善</h3>
+<p class="" data-zh="运输测试中，原包装无法有效保护灯板。重新设计缓冲结构，简化内部固定方式。" data-en="Transport tests revealed damage to the light boards. Redesigned the cushioning and simplified how the assemblies were secured.">运输测试中，原包装无法有效保护灯板。重新设计缓冲结构，简化内部固定方式。</p>
+<ul class="project-list">
+<li class="" data-zh="通过跌落与耐压测试，单箱装载量提升 50%" data-en="Passed drop and compression tests and increased units per box by 50%">通过跌落与耐压测试，单箱装载量提升 50%</li></ul>
+</article>
+</div>
+</div>
+</section>
+<section id="portfolio" class="section">
+<div class="container">
+<header class="section-head reveal"><span class="eyebrow" data-zh="作品集" data-en="Portfolio">作品集</span>
+<h2 class="" data-zh="设计概念图" data-en="Design concepts">设计概念图</h2>
+</header>
+<p class="about-text" data-zh="作品按外观特征重新绘制，内部结构、尺寸及装配细节均已简化。" data-en="Concept sketches based on the external form of each design. The drawings omit actual dimensions, structures or assemblies.">作品按外观特征重新绘制，内部结构、尺寸及装配细节均已简化。</p>
+<div class="work-grid">
+<figure class="work reveal" tabindex="0" role="button" data-caption-zh="DLP 智能大灯设计 #1 · 概念示意" data-caption-en="DLP Smart Headlamp Design #1 · Concept">
+<div class="work-thumb"><img src="assets/portfolio-v2.0.0/concept-1.svg" alt="DLP 智能大灯设计 #1 / DLP Smart Headlamp Design #1">
+<div class="work-overlay"><span class="" data-zh="放大示意图" data-en="Enlarge concept">放大示意图</span>
+</div>
+</div><figcaption>
+<h3 class="" data-zh="DLP 智能大灯设计 #1" data-en="DLP Smart Headlamp Design #1">DLP 智能大灯设计 #1</h3></figcaption>
+</figure>
+<figure class="work reveal" tabindex="0" role="button" data-caption-zh="DLP 智能大灯设计 #2 · 概念示意" data-caption-en="DLP Smart Headlamp Design #2 · Concept">
+<div class="work-thumb"><img src="assets/portfolio-v2.0.0/concept-2.svg" alt="DLP 智能大灯设计 #2 / DLP Smart Headlamp Design #2">
+<div class="work-overlay"><span class="" data-zh="放大示意图" data-en="Enlarge concept">放大示意图</span>
+</div>
+</div><figcaption>
+<h3 class="" data-zh="DLP 智能大灯设计 #2" data-en="DLP Smart Headlamp Design #2">DLP 智能大灯设计 #2</h3></figcaption>
+</figure>
+<figure class="work reveal" tabindex="0" role="button" data-caption-zh="DLP 智能大灯设计 #3 · 概念示意" data-caption-en="DLP Smart Headlamp Design #3 · Concept">
+<div class="work-thumb"><img src="assets/portfolio-v2.0.0/concept-3.svg" alt="DLP 智能大灯设计 #3 / DLP Smart Headlamp Design #3">
+<div class="work-overlay"><span class="" data-zh="放大示意图" data-en="Enlarge concept">放大示意图</span>
+</div>
+</div><figcaption>
+<h3 class="" data-zh="DLP 智能大灯设计 #3" data-en="DLP Smart Headlamp Design #3">DLP 智能大灯设计 #3</h3></figcaption>
+</figure>
+<figure class="work reveal" tabindex="0" role="button" data-caption-zh="DLP 光机设计 · 概念示意" data-caption-en="DLP Optical Engine Design · Concept">
+<div class="work-thumb"><img src="assets/portfolio-v2.0.0/concept-4.svg" alt="DLP 光机设计 / DLP Optical Engine Design">
+<div class="work-overlay"><span class="" data-zh="放大示意图" data-en="Enlarge concept">放大示意图</span>
+</div>
+</div><figcaption>
+<h3 class="" data-zh="DLP 光机设计" data-en="DLP Optical Engine Design">DLP 光机设计</h3></figcaption>
+</figure>
+<figure class="work reveal" tabindex="0" role="button" data-caption-zh="ADB 大灯设计 · 概念示意" data-caption-en="ADB Headlamp Design · Concept">
+<div class="work-thumb"><img src="assets/portfolio-v2.0.0/concept-5.svg" alt="ADB 大灯设计 / ADB Headlamp Design">
+<div class="work-overlay"><span class="" data-zh="放大示意图" data-en="Enlarge concept">放大示意图</span>
+</div>
+</div><figcaption>
+<h3 class="" data-zh="ADB 大灯设计" data-en="ADB Headlamp Design">ADB 大灯设计</h3></figcaption>
+</figure>
+<figure class="work reveal" tabindex="0" role="button" data-caption-zh="工装设计 · 概念示意" data-caption-en="Fixture Design · Concept">
+<div class="work-thumb"><img src="assets/portfolio-v2.0.0/concept-6.svg" alt="工装设计 / Fixture Design">
+<div class="work-overlay"><span class="" data-zh="放大示意图" data-en="Enlarge concept">放大示意图</span>
+</div>
+</div><figcaption>
+<h3 class="" data-zh="工装设计" data-en="Fixture Design">工装设计</h3></figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section id="patents" class="section">
+<div class="container">
+<header class="section-head reveal"><span class="eyebrow" data-zh="技术成果" data-en="Innovation">技术成果</span>
+<h2 class="" data-zh="专利与研究" data-en="Patents and research">专利与研究</h2>
+</header>
+<div class="project-grid">
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">01</span><span class="project-tag" data-zh="申请公开" data-en="Published application">申请公开</span>
+</div>
+<h3 class="" data-zh="车灯投影系统及车辆" data-en="Vehicle lamp projection system and vehicle">车灯投影系统及车辆</h3>
+<p class="" data-zh="CN121254550A · 第一发明人 · 2026 年 1 月公开" data-en="CN121254550A · First-listed inventor · Published January 2026">CN121254550A · 第一发明人 · 2026 年 1 月公开</p>
+</article>
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">02</span><span class="project-tag" data-zh="申请公开" data-en="Published application">申请公开</span>
+</div>
+<h3 class="" data-zh="透镜组件与制造方法" data-en="Lens assembly and manufacturing method">透镜组件与制造方法</h3>
+<p class="" data-zh="CN121578516A · 第一发明人 · 2026 年 2 月公开" data-en="CN121578516A · First-listed inventor · Published February 2026">CN121578516A · 第一发明人 · 2026 年 2 月公开</p>
+</article>
+<article class="project-card reveal">
+<div class="project-top"><span class="project-index">03</span><span class="project-tag" data-zh="授权公告" data-en="Granted patent">授权公告</span>
+</div>
+<h3 class="" data-zh="图像生成单元与抬头显示" data-en="Image generation for head-up displays">图像生成单元与抬头显示</h3>
+<p class="" data-zh="CN120559909B · 第四发明人 · 2026 年 5 月授权公告" data-en="CN120559909B · Fourth-listed inventor · Grant published May 2026">CN120559909B · 第四发明人 · 2026 年 5 月授权公告</p>
+</article>
+</div>
+</div>
+</section>    <section class="section" id="education">
       <div class="container">
         <header class="section-head reveal">
           <span class="eyebrow" data-zh="教育背景" data-en="Education"></span>
@@ -104,7 +281,7 @@
             <span class="tl-dot"></span>
             <span class="tl-meta">2017 – 2021</span>
             <h3 data-zh="鲁东大学" data-en="Ludong University"></h3>
-            <p class="tl-sub" data-zh="车辆工程 · 工学学士" data-en="Vehicle Engineering · B.E."></p>
+            <p class="tl-sub" data-zh="车辆工程（工学学士）" data-en="B.E. in Vehicle Engineering"></p>
             <p class="tl-desc"
                data-zh="担任班长；获国家励志奖学金、优秀毕业生、优秀党员、优秀学生干部等荣誉。"
                data-en="Served as class monitor; received the National Endeavor Scholarship, Outstanding Graduate, Outstanding Party Member and Outstanding Student Cadre awards."></p>
@@ -123,7 +300,7 @@
             <span class="tl-dot"></span>
             <span class="tl-meta">2021 – 2024</span>
             <h3 data-zh="上海工程技术大学" data-en="Shanghai University of Engineering Science"></h3>
-            <p class="tl-sub" data-zh="机械工程 · 硕士研究生" data-en="Mechanical Engineering · M.S."></p>
+            <p class="tl-sub" data-zh="机械工程（硕士研究生）" data-en="M.S. in Mechanical Engineering"></p>
             <p class="tl-desc"
                data-zh="研究方向：氢燃料电池热管理及结构与性能。获国家奖学金、上海市优秀毕业生、一等奖学金、三好学生（优秀共青团干部）等荣誉。"
                data-en="Research focus: hydrogen fuel cell thermal management and structure-performance. Received the National Scholarship, Shanghai Outstanding Graduate, First-Class Scholarship and 'Three-Good' Student (Outstanding Youth League Cadre) awards."></p>
@@ -144,172 +321,12 @@
       </div>
     </section>
 
-    <!-- ===================== 工作经历 ===================== -->
-    <section class="section" id="experience">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="eyebrow" data-zh="工作经历" data-en="Experience"></span>
-          <h2 data-zh="职业经历" data-en="Career"></h2>
-        </header>
-
-        <div class="timeline">
-          <article class="tl-item reveal">
-            <span class="tl-dot"></span>
-            <span class="tl-meta" data-zh="2024 – 至今" data-en="2024 – Present">2024 – 至今</span>
-            <h3 data-zh="歌尔股份有限公司 · 结构研发岗" data-en="Goertek Inc. · Structural R&amp;D Engineer"></h3>
-            <p class="tl-sub" data-zh="车载光学产品方向" data-en="Automotive optical products"></p>
-            <p class="tl-list-title" data-zh="主要职责" data-en="Key Responsibilities"></p>
-            <ul class="tl-list">
-              <li data-zh="独立负责1款DLP光机、1款TFT光机及5款车载智能大灯的结构设计，完成包络设计、3D建模与2D工程图输出"
-                  data-en="Independently led structural design of 1 DLP optical engine, 1 TFT optical engine and 5 smart automotive headlamps — envelope design, 3D modeling and 2D engineering drawings"></li>
-              <li data-zh="主导金属/塑胶结构件供应商DFM评审30余次、公差分析10余次，从源头规避光学问题与返工"
-                  data-en="Led 30+ DFM reviews with metal/plastic suppliers and 10+ tolerance analyses to prevent optical issues and rework"></li>
-              <li data-zh="维护产品全领域BOM，跟进客户产线问题8次并推动多部门闭环"
-                  data-en="Maintained product BOMs and resolved 8 customer production-line issues with cross-functional teams"></li>
-              <li data-zh="兼任自研大灯项目经理，统筹结构、光学与制造资源按期交付"
-                  data-en="Served as project manager for a self-developed headlamp, coordinating structure, optics and manufacturing to on-time delivery"></li>
-              <li data-zh="独立撰写专利2篇，基于Claude Code搭建办公提效软件3个，获公司AI应用创新大赛二等奖（前20%）"
-                  data-en="Independently filed 2 patents, built 3 office-productivity tools with Claude Code, and won 2nd prize (top 20%) in the company's AI innovation contest"></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== 项目经历 ===================== -->
-    <section class="section section-alt" id="projects">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="eyebrow" data-zh="项目经历" data-en="Projects"></span>
-          <h2 data-zh="代表项目" data-en="Selected Projects"></h2>
-        </header>
-
-        <div class="project-grid">
-          <article class="project-card reveal">
-            <div class="project-top">
-              <span class="project-index">01</span>
-              <div class="project-top-right">
-                <span class="project-tag" data-zh="包装结构" data-en="Packaging"></span>
-                <span class="project-date">2026.02</span>
-              </div>
-            </div>
-            <h3 data-zh="光机量产项目包装结构设计" data-en="Packaging Design for Optical Engine Mass Production"></h3>
-            <p data-zh="原吸塑盒包装耐压不足，导致灯板在跌落、震动测试中被压坏。参考其他项目 EPE 方案，独立完成 EPE 缓冲结构设计，取消内部多余缓冲板和皮筋。"
-               data-en="Original blister packaging lacked compression strength, so LED boards were damaged in drop and vibration tests. Referencing existing EPE solutions, I independently designed an EPE cushioning structure and removed redundant internal buffers and rubber bands."></p>
-            <ul class="project-list">
-              <li data-zh="新包装通过跌落与耐压测试" data-en="New packaging passed drop and compression tests"></li>
-              <li data-zh="每箱收容数从 40 件提升至 60 件" data-en="Units per box increased from 40 to 60"></li>
-              <li data-zh="单件包装成本降低 20% 以上" data-en="Per-unit packaging cost cut by over 20%"></li>
-            </ul>
-          </article>
-
-          <article class="project-card reveal">
-            <div class="project-top">
-              <span class="project-index">02</span>
-              <div class="project-top-right">
-                <span class="project-tag" data-zh="车载大灯" data-en="Headlamp"></span>
-                <span class="project-date">2025.10</span>
-              </div>
-            </div>
-            <h3 data-zh="自研大灯项目（结构设计兼项目经理）" data-en="Self-Developed Headlamp (Structural Design &amp; PM)"></h3>
-            <p data-zh="临近重要展会，需在极短时间内完成样机生产。拉通光学与结构团队，推动标准件替代非标件，将复杂及非必要部件从 CNC 加工改为 3D 打印。"
-               data-en="A major exhibition was approaching and the prototype had to be produced in very little time. Aligned the optics and structure teams, replaced non-standard parts with standard ones, and switched complex/unnecessary parts from CNC machining to 3D printing."></p>
-            <ul class="project-list">
-              <li data-zh="工期从 50 天缩短至 25 天" data-en="Lead time cut from 50 to 25 days"></li>
-              <li data-zh="总体成本降低 50%" data-en="Overall cost reduced by 50%"></li>
-              <li data-zh="产品顺利展出" data-en="Product showcased on schedule"></li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== 作品 ===================== -->
-    <section class="section" id="portfolio">
-      <div class="container">
-        <header class="section-head reveal">
-          <span class="eyebrow" data-zh="作品" data-en="Portfolio"></span>
-          <h2 data-zh="作品集" data-en="Selected Works"></h2>
-        </header>
-
-        <div class="work-grid">
-          <figure class="work reveal" data-caption-zh="DLP 智能大灯设计 #1" data-caption-en="DLP Smart Headlamp Design #1">
-            <div class="work-thumb">
-              <img src="assets/images/work-1.jpg" alt="DLP 智能大灯设计 #1" loading="lazy"
-                   onerror="this.onerror=null;this.src='assets/images/placeholder.svg'" />
-              <div class="work-overlay"><span data-zh="点击查看" data-en="Click to view"></span></div>
-            </div>
-            <figcaption>
-              <h3 data-zh="DLP 智能大灯设计 #1" data-en="DLP Smart Headlamp Design #1"></h3>
-            </figcaption>
-          </figure>
-
-          <figure class="work reveal" data-caption-zh="DLP 智能大灯设计 #2" data-caption-en="DLP Smart Headlamp Design #2">
-            <div class="work-thumb">
-              <img src="assets/images/work-2.jpg" alt="DLP 智能大灯设计 #2" loading="lazy"
-                   onerror="this.onerror=null;this.src='assets/images/placeholder.svg'" />
-              <div class="work-overlay"><span data-zh="点击查看" data-en="Click to view"></span></div>
-            </div>
-            <figcaption>
-              <h3 data-zh="DLP 智能大灯设计 #2" data-en="DLP Smart Headlamp Design #2"></h3>
-            </figcaption>
-          </figure>
-
-          <figure class="work reveal" data-caption-zh="DLP 智能大灯设计 #3" data-caption-en="DLP Smart Headlamp Design #3">
-            <div class="work-thumb">
-              <img src="assets/images/work-3.jpg" alt="DLP 智能大灯设计 #3" loading="lazy"
-                   onerror="this.onerror=null;this.src='assets/images/placeholder.svg'" />
-              <div class="work-overlay"><span data-zh="点击查看" data-en="Click to view"></span></div>
-            </div>
-            <figcaption>
-              <h3 data-zh="DLP 智能大灯设计 #3" data-en="DLP Smart Headlamp Design #3"></h3>
-            </figcaption>
-          </figure>
-
-          <figure class="work reveal" data-caption-zh="DLP 光机设计" data-caption-en="DLP Optical Engine Design">
-            <div class="work-thumb">
-              <img src="assets/images/work-4.jpg" alt="DLP 光机设计" loading="lazy"
-                   onerror="this.onerror=null;this.src='assets/images/placeholder.svg'" />
-              <div class="work-overlay"><span data-zh="点击查看" data-en="Click to view"></span></div>
-            </div>
-            <figcaption>
-              <h3 data-zh="DLP 光机设计" data-en="DLP Optical Engine Design"></h3>
-            </figcaption>
-          </figure>
-
-          <figure class="work reveal" data-caption-zh="ADB 大灯设计" data-caption-en="ADB Headlamp Design">
-            <div class="work-thumb">
-              <img src="assets/images/work-5.jpg" alt="ADB 大灯设计" loading="lazy"
-                   onerror="this.onerror=null;this.src='assets/images/placeholder.svg'" />
-              <div class="work-overlay"><span data-zh="点击查看" data-en="Click to view"></span></div>
-            </div>
-            <figcaption>
-              <h3 data-zh="ADB 大灯设计" data-en="ADB Headlamp Design"></h3>
-            </figcaption>
-          </figure>
-
-          <figure class="work reveal" data-caption-zh="工装设计" data-caption-en="Fixture Design">
-            <div class="work-thumb">
-              <img src="assets/images/work-6.jpg" alt="工装设计" loading="lazy"
-                   onerror="this.onerror=null;this.src='assets/images/placeholder.svg'" />
-              <div class="work-overlay"><span data-zh="点击查看" data-en="Click to view"></span></div>
-            </div>
-            <figcaption>
-              <h3 data-zh="工装设计" data-en="Fixture Design"></h3>
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== 联系方式 ===================== -->
-    <section class="section section-alt" id="contact">
+    <section class="section" id="contact">
       <div class="container">
         <header class="section-head center reveal">
-          <span class="eyebrow" data-zh="联系我" data-en="Contact"></span>
-          <h2 data-zh="期待与你的合作" data-en="Let's work together"></h2>
-          <p class="section-note" data-zh="如果我的经验符合你的需求，欢迎随时联系我。"
-             data-en="If my experience fits what you're looking for, feel free to reach out."></p>
+          <span class="eyebrow" data-zh="联系" data-en="Contact"></span>
+          <h2 data-zh="合作与交流" data-en="Get in touch"></h2>
+
         </header>
 
         <div class="contact-grid reveal">
@@ -348,13 +365,12 @@
   </footer>
 
   <!-- ===================== 作品灯箱 ===================== -->
-  <div class="lightbox" id="lightbox" hidden>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
     <button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭 / Close">×</button>
-    <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+    <img class="lightbox-img" id="lightboxImg" alt="" />
     <p class="lightbox-caption" id="lightboxCaption"></p>
   </div>
 
-  <script src="assets/js/main.js"></script>
+<script src="assets/portfolio-v2.0.0/main.js"></script>
   <script src="assets/js/analytics.js" defer></script>
-</body>
-</html>
+</body></html>
